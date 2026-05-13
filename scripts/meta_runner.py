@@ -15,7 +15,7 @@ import torch as tt
 from causal_attack.art import Baselines
 from causal_attack.extraction import ExtractionType
 from causal_attack.model import load_model, yolo_result_to_pred, ModelType
-from causal_attack.square_attack.utils import get_resp_map
+from causal_attack.meta.utils import get_resp_map
 
 
 def visualize_attack(x_orig, x_adv, model, target_y):
